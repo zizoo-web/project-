@@ -1,0 +1,18 @@
+groups:
+  - name: notes-app-alerts
+    rules:
+      - alert: AppDown
+        expr: up{job="notes-app"} == 0
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Notes app is down"
+
+      - alert: HighErrorRate
+        expr: sum(rate(http_requests_total{status=~"5.."}[1m])) > 0.1
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "More than 0.1 server errors per second"
