@@ -1,5 +1,7 @@
 # ESOF401 – Deploy and Observe a Small Application
 
+**Student:** ziyad hezzam – 20222022773
+
 A small **Notes API** (Python / Flask) that is packaged, tested and deployed automatically, and made observable.
 
 | Phase | Tool |
@@ -41,7 +43,7 @@ Logs are written to stdout as one JSON object per line (`INFO`, `WARNING`, `ERRO
 Requirements: Docker with Compose.
 
 ```bash
-cp .env.example .env        # then edit STUDENT_ID and STUDENT_NAME
+cp .env.example .env        # optional: defaults already contain the student ID and name
 docker compose up --build -d
 ```
 

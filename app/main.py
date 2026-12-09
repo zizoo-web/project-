@@ -26,8 +26,8 @@ from prometheus_client import (
     generate_latest,
 )
 
-STUDENT_ID = os.getenv("STUDENT_ID", "CHANGE_ME")
-STUDENT_NAME = os.getenv("STUDENT_NAME", "CHANGE_ME")
+STUDENT_ID = os.getenv("STUDENT_ID", "20222022773")
+STUDENT_NAME = os.getenv("STUDENT_NAME", "ziyad hezzam")
 APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
 
 
